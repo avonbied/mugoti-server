@@ -1,0 +1,48 @@
+SOURCE-AVAILABLE NONCOMMERCIAL LICENSE
+Owner-Exclusive Commercial Rights, Version 1.0
+
+Copyright (c) 2026 Lex the Aristocrat
+Project: Mugoti
+
+1. DEFINITIONS
+"Software" means the source code, documentation, and associated files distributed with this license, excluding third-party components governed by their own licenses.
+"Owner" means "Lex the Aristocrat", the copyright holder identified above, or a successor who lawfully acquires the relevant rights.
+"Commercial Use" means use, reproduction, distribution, hosting, licensing, or other exploitation of the Software or a derivative work primarily intended to generate revenue, fees, or other financial compensation, whether directly or indirectly. This includes selling copies, paid access, subscriptions, paid hosting, advertising-supported services, and incorporating the Software into a paid product or service.
+"Noncommercial Use" means use that is not Commercial Use.
+
+2. NONCOMMERCIAL PERMISSION
+Subject to this license, the Owner grants each recipient a worldwide, royalty-free, nonexclusive, revocable only for breach license to access, use, copy, modify, and redistribute the Software and modified versions solely for Noncommercial Use.
+
+3. COMMERCIAL RIGHTS RESERVED
+Only the Owner may commercially exploit the Software under this license. No other person or organization receives permission for Commercial Use unless the Owner grants separate, express written authorization. This restriction applies to modified versions and derivative works to the extent they incorporate copyright-protected portions of the Software.
+
+4. REDISTRIBUTION CONDITIONS
+Anyone redistributing the Software or modified versions under this license must:
+(a) retain this copyright notice and the complete license text;
+(b) identify significant modifications and their authors where reasonably practicable;
+(c) distribute the covered portions under these same noncommercial terms; and
+(d) not represent themselves as the Owner or as commercially authorized by the Owner.
+
+5. CONTRIBUTIONS
+Contributors retain copyright in their original contributions unless they separately agree otherwise. Submission of a contribution does not automatically transfer copyright or grant the Owner exclusive commercial rights in that contribution. The Owner must obtain any additional rights needed to commercially license contributed material.
+
+6. THIRD-PARTY MATERIAL
+This license does not override the licenses of third-party components. Recipients must comply with all applicable third-party terms.
+
+7. NO TRADEMARK LICENSE
+No permission is granted to use the Owner's names, logos, or trademarks except as needed for accurate attribution.
+
+8. TERMINATION
+Rights granted under this license terminate automatically upon a material violation. Rights are reinstated if the Owner expressly agrees in writing. Termination does not affect licenses separately granted by the Owner.
+
+9. DISCLAIMER
+THE SOFTWARE IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT, TO THE EXTENT PERMITTED BY LAW.
+
+10. LIMITATION OF LIABILITY
+TO THE EXTENT PERMITTED BY LAW, THE OWNER AND CONTRIBUTORS SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM USE OF OR INABILITY TO USE THE SOFTWARE.
+
+11. SEPARATE COMMERCIAL LICENSING
+To request commercial permission, contact: git@avonbied.me
+Any commercial authorization must be documented in a separate written agreement with the applicable rights holders.
+
+END OF LICENSE
